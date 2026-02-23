@@ -18,7 +18,7 @@ O Rosalind é uma plataforma online com problemas de bioinformática que combina
 
 - Python 3
 
-## 📂 Estrutura
+## Estrutura
 
 Cada arquivo corresponde a um problema resolvido da plataforma, organizado por categoria.
 
